@@ -1,4 +1,4 @@
-# TypeScript Express Starter Kit <br>[![Travis (.com)](https://img.shields.io/travis/com/PW486/express-ts-starter.svg?style=flat-square)](https://travis-ci.com/PW486/express-ts-starter) [![GitHub issues](https://img.shields.io/github/issues/PW486/express-ts-starter.svg?style=flat-square&color=brown)](https://github.com/PW486/express-ts-starter/issues) [![GitHub forks](https://img.shields.io/github/forks/PW486/express-ts-starter.svg?style=flat-square)](https://github.com/PW486/express-ts-starter/network) [![GitHub stars](https://img.shields.io/github/stars/PW486/express-ts-starter.svg?style=flat-square&color=orange)](https://github.com/PW486/express-ts-starter/stargazers) [![GitHub license](https://img.shields.io/github/license/PW486/express-ts-starter.svg?style=flat-square&color=violet)](https://github.com/PW486/express-ts-starter/blob/develop/LICENSE) ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/PW486/express-ts-starter.svg?color=blueviolet&style=flat-square) ![GitHub last commit](https://img.shields.io/github/last-commit/PW486/express-ts-starter.svg?style=flat-square&color=red) [![David](https://img.shields.io/david/PW486/express-ts-starter.svg?style=flat-square&color=green)](https://david-dm.org/PW486/express-ts-starter)
+# TypeScript Express Starter Kit <br>[![Travis (.com)](https://img.shields.io/travis/com/PW486/express-ts-starter.svg?style=flat-square)](https://travis-ci.com/PW486/express-ts-starter) [![GitHub issues](https://img.shields.io/github/issues/PW486/express-ts-starter.svg?style=flat-square&color=brown)](https://github.com/PW486/express-ts-starter/issues) [![GitHub forks](https://img.shields.io/github/forks/PW486/express-ts-starter.svg?style=flat-square)](https://github.com/PW486/express-ts-starter/network) [![GitHub stars](https://img.shields.io/github/stars/PW486/express-ts-starter.svg?style=flat-square&color=orange)](https://github.com/PW486/express-ts-starter/stargazers) [![GitHub license](https://img.shields.io/github/license/PW486/express-ts-starter.svg?style=flat-square&color=violet)](https://github.com/PW486/express-ts-starter/blob/develop/LICENSE) ![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/PW486/express-ts-starter.svg?color=blueviolet&style=flat-square) ![GitHub last commit](https://img.shields.io/github/last-commit/PW486/express-ts-starter.svg?style=flat-square&color=red)
 
 > 🚀 Quick Start TypeScript Express
 
@@ -149,11 +149,9 @@ Other directories contain app configuration, db migration, typescript declaratio
 
 ## Demo
 
-[![Create React Ant Design Boilerplate](https://user-images.githubusercontent.com/14247340/69508953-a9f42d00-0f7a-11ea-97bc-2369b7e65676.png)](https://www.youtube.com/watch?v=-TT-cMpDv1c)
-- [Create React Ant Design Boilerplate](https://github.com/PW486/react-antd-boilerplate)
+https://github.com/user-attachments/assets/9c62237a-8f61-4b6c-84e0-e9356c90d3dd
 
-[![SwiftUI Skeleton App](https://user-images.githubusercontent.com/14247340/69509156-50d8c900-0f7b-11ea-993e-a05ce2eddfd6.png)](https://www.youtube.com/watch?v=zL5UUI-HuB8)
-- [SwiftUI Skeleton App](https://github.com/PW486/swiftui-skeleton-app)
+https://github.com/user-attachments/assets/fbb890a3-fd0b-4d0d-bbbd-9f7778fafb29
 
 ## License
 
